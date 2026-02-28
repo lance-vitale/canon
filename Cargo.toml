@@ -1,0 +1,27 @@
+[package]
+name = "canon"
+version = "0.1.0"
+edition = "2021"
+description = "A markdown composition system with recursive imports"
+license = "MIT"
+
+[dependencies]
+# CLI
+clap = { version = "4", features = ["derive"] }
+
+# Frontmatter parsing
+serde = { version = "1", features = ["derive"] }
+serde_yaml = "0.9"
+
+# Import pattern matching
+regex = "1"
+
+# Folder wildcards
+glob = "0.3"
+
+# Markdown parsing for anchors
+pulldown-cmark = "0.10"
+
+# Error handling
+thiserror = "1"
+anyhow = "1"
